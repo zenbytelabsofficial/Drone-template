@@ -1,0 +1,12 @@
+{
+  "name": "udrone-template",
+  "version": "1.0.0",
+  "description": "Udrone static template project with browser-sync dev server",
+  "scripts": {
+    "dev": "browser-sync start --server --files \"**/*\" --startPath \"themes/udrone/index.html\"",
+    "start": "browser-sync start --server --files \"**/*\" --startPath \"themes/udrone/index.html\""
+  },
+  "devDependencies": {
+    "browser-sync": "^3.0.3"
+  }
+}
